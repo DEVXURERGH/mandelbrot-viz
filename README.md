@@ -71,20 +71,9 @@ py -3.12 -m pip install -r requirements.txt
 
 ## 5. Запуск
 
-```bash
+```
 # общий вид множества, 1200x800, 200 итераций
 py -3.12 main.py -o out/mandelbrot.png
-
-# та же картинка поменьше и побыстрее
-py -3.12 main.py --size 600x400 --max-iter 80 -o out/quick.png
-
-# фрактальная деталь «морской конёк»: приближение в 1750 раз, плавная раскраска
-py -3.12 main.py --center -0.7435 0.1314 --width 0.002 \
-                 --max-iter 600 --smooth --cmap inferno \
-                 --size 1000x667 -o examples/seahorse.png
-
-# без осей и подписей — «чистая» картинка
-py -3.12 main.py --no-axes --cmap viridis -o out/clean.png
 ```
 
 Вывод в консоль:
